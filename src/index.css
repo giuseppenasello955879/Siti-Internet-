@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-heading: 'Oswald', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #080808;
+    color: #F5F5F5;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: var(--font-heading);
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+}
+
+/* Subtle industrial dark texture & copper glows */
+.bg-grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+.bg-radial-copper {
+  background: radial-gradient(circle at 50% 0%, rgba(197, 106, 50, 0.15) 0%, rgba(8, 8, 8, 0) 65%);
+}
+
+.copper-border-gradient {
+  border-image: linear-gradient(135deg, rgba(232, 148, 85, 0.4), rgba(197, 106, 50, 0.1), rgba(255, 106, 26, 0.2)) 1;
+}
+
+.copper-glow {
+  box-shadow: 0 0 25px -5px rgba(197, 106, 50, 0.3);
+}
+
+.copper-glow-sm {
+  box-shadow: 0 0 15px -3px rgba(197, 106, 50, 0.25);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Olympia Gym DS | Studio Personal Coaching Denj Settimo",
+  "description": "Palestra e Studio di Personal Coaching a Piazza Armerina (EN). Allenamento personalizzato, ricomposizione corporea e metodo scientifico con Denj Settimo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
