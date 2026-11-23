@@ -22,6 +22,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenConsultation }) => {
     { label: 'HOME', href: '#home' },
     { label: 'CHI SIAMO', href: '#chi-siamo' },
     { label: 'PERSONAL TRAINING', href: '#personal-training' },
+    { label: 'STAFF', href: '#staff' },
     { label: 'TRASFORMAZIONI', href: '#trasformazioni' },
     { label: 'SERVIZI', href: '#servizi' },
     { label: 'METODO', href: '#metodo' },
@@ -38,7 +39,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenConsultation }) => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between gap-6">
+        <div className="flex items-center justify-between gap-4">
           
           {/* Brand Zone: Clean single-line wordmark with DS copper insignia */}
           <a href="#home" className="flex items-center gap-3 shrink-0 group">
@@ -56,7 +57,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenConsultation }) => {
           </a>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-xs font-heading tracking-widest text-[#B7B7B7]">
+          <nav className="hidden xl:flex items-center gap-4 2xl:gap-5 text-xs font-heading tracking-widest text-[#B7B7B7]">
             {navLinks.map((link) => (
               <a
                 key={link.label}

@@ -64,6 +64,9 @@ export const Footer: React.FC = () => {
                 <a href="#personal-training" className="hover:text-[#E89455] transition-colors">Personal Training (Denj Settimo)</a>
               </li>
               <li>
+                <a href="#staff" className="hover:text-[#E89455] transition-colors">Staff &amp; Nutrizione</a>
+              </li>
+              <li>
                 <a href="#trasformazioni" className="hover:text-[#E89455] transition-colors">Trasformazioni Prima & Dopo</a>
               </li>
               <li>
@@ -109,6 +112,21 @@ export const Footer: React.FC = () => {
               <p>Lun - Ven: 07:30 - 21:30</p>
               <p>Sabato: 08:30 - 18:00</p>
               <p>Domenica: Sessioni speciali su prenotazione</p>
+            </div>
+
+            <div className="pt-3 border-t border-[#181818] text-xs space-y-1">
+              <span className="font-heading font-semibold text-white block">PARTNER INTEGRAZIONE (-25%):</span>
+              <a
+                href="https://www.genesis-nutrition.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#E89455] hover:text-[#FF6A1A] font-medium transition-colors block"
+              >
+                WWW.GENESIS-NUTRITION.COM
+              </a>
+              <p className="text-[#999]">
+                Usa il codice sconto <strong className="text-white font-mono">OLYMPIAGYM25</strong> per il 25% di sconto.
+              </p>
             </div>
           </div>
 

@@ -3,6 +3,8 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { IntroSection } from './components/IntroSection';
 import { CoachSection } from './components/CoachSection';
+import { StaffSection } from './components/StaffSection';
+import { PartnerNutritionSection } from './components/PartnerNutritionSection';
 import { TransformationsSection } from './components/TransformationsSection';
 import { ServicesSection } from './components/ServicesSection';
 import { MethodSection } from './components/MethodSection';
@@ -32,6 +34,12 @@ export default function App() {
 
         {/* Denj Settimo - Studio Personal Coaching DS */}
         <CoachSection onOpenConsultation={() => setConsultationOpen(true)} />
+
+        {/* Our Staff - Nutritionist Area */}
+        <StaffSection onOpenConsultation={() => setConsultationOpen(true)} />
+
+        {/* Partner Integration - Genesis Nutrition 25% Discount */}
+        <PartnerNutritionSection />
 
         {/* Real Transformations (Before & After interactive comparison) */}
         <TransformationsSection />

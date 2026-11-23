@@ -348,38 +348,3 @@ export const FACILITY_HIGHLIGHTS: FacilitySpotlight[] = [
     specs: ["Massima riservatezza e concentrazione", "Attrezzatura riservata alla sessione", "Climatizzazione e acustica dedicata"]
   }
 ];
-
-export const INSTAGRAM_POSTS = [
-  {
-    id: "ig-1",
-    tag: "COACHING",
-    caption: "La costanza batte il talento ogni volta che il talento smette di lavorare. Sessione di stacco con focus sul blocco scapolare e spinta di gambe.",
-    likes: 184,
-    comments: 24,
-    date: "2 giorni fa"
-  },
-  {
-    id: "ig-2",
-    tag: "TRANSFORMATION",
-    caption: "16 settimane di pura dedizione. -11kg e una nuova consapevolezza del proprio corpo. Il metodo non mente.",
-    likes: 295,
-    comments: 41,
-    date: "5 giorni fa"
-  },
-  {
-    id: "ig-3",
-    tag: "DISCIPLINA",
-    caption: "Non aspettare il lunedì giusto. Inizia oggi con ciò che hai. Olympia Gym DS ti aspetta in Via Pietro Mascagni.",
-    likes: 212,
-    comments: 18,
-    date: "1 settimana fa"
-  },
-  {
-    id: "ig-4",
-    tag: "METODO DS",
-    caption: "Perché la traiettoria del gomito cambia tutto nell'ipertrofia del gran dorsale. Tecnica prima dei carichi.",
-    likes: 340,
-    comments: 52,
-    date: "2 settimane fa"
-  }
-];
