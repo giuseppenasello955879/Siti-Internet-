@@ -64,10 +64,10 @@ export const Footer: React.FC = () => {
                 <a href="#personal-training" className="hover:text-[#E89455] transition-colors">Personal Training (Denj Settimo)</a>
               </li>
               <li>
-                <a href="#staff" className="hover:text-[#E89455] transition-colors">Staff &amp; Nutrizione</a>
+                <a href="#staff" className="hover:text-[#E89455] transition-colors">Il Nostro Staff (Nutrizione &amp; Ortopedia)</a>
               </li>
               <li>
-                <a href="#trasformazioni" className="hover:text-[#E89455] transition-colors">Trasformazioni Prima & Dopo</a>
+                <a href="#trasformazioni" className="hover:text-[#E89455] transition-colors">Prima &amp; Dopo (Simona)</a>
               </li>
               <li>
                 <a href="#servizi" className="hover:text-[#E89455] transition-colors">Servizi & Percorsi</a>

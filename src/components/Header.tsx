@@ -23,7 +23,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenConsultation }) => {
     { label: 'CHI SIAMO', href: '#chi-siamo' },
     { label: 'PERSONAL TRAINING', href: '#personal-training' },
     { label: 'STAFF', href: '#staff' },
-    { label: 'TRASFORMAZIONI', href: '#trasformazioni' },
+    { label: 'PRIMA & DOPO', href: '#trasformazioni' },
     { label: 'SERVIZI', href: '#servizi' },
     { label: 'METODO', href: '#metodo' },
     { label: 'LA PALESTRA', href: '#la-palestra' },
@@ -57,7 +57,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenConsultation }) => {
           </a>
 
           {/* Desktop Nav Links */}
-          <nav className="hidden xl:flex items-center gap-4 2xl:gap-5 text-xs font-heading tracking-widest text-[#B7B7B7]">
+          <nav className="hidden xl:flex items-center gap-3.5 2xl:gap-5 text-[11px] 2xl:text-xs font-heading tracking-widest text-[#B7B7B7]">
             {navLinks.map((link) => (
               <a
                 key={link.label}

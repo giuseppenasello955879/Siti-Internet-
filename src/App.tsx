@@ -41,8 +41,8 @@ export default function App() {
         {/* Partner Integration - Genesis Nutrition 25% Discount */}
         <PartnerNutritionSection />
 
-        {/* Real Transformations (Before & After interactive comparison) */}
-        <TransformationsSection />
+        {/* Simona Before & After Interactive Transformation */}
+        <TransformationsSection onOpenConsultation={() => setConsultationOpen(true)} />
 
         {/* Services & Pathways */}
         <ServicesSection onSelectService={() => setConsultationOpen(true)} />
